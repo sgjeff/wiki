@@ -28,6 +28,8 @@ table{width:100%;border-collapse:collapse;font-size:13px;margin:12px 0}
 th,td{padding:7px 9px;text-align:center;border-bottom:1px solid #21262d;white-space:nowrap}
 th{color:var(--muted);font-weight:600;font-size:12px;position:sticky;top:0;background:var(--card)}
 td.name{text-align:left;font-weight:600}
+.tblwrap td.name{position:sticky;left:0;background:var(--card);z-index:2;box-shadow:1px 0 0 var(--border)}
+.tblwrap th:first-child{position:sticky;left:0;z-index:3;background:var(--card)}
 td.note{text-align:left;color:var(--muted);font-size:11px;white-space:normal;min-width:160px}
 tr:hover td{background:#1c2128}
 .yearsec{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:22px;margin:20px 0}
